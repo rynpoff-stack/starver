@@ -1,0 +1,3 @@
+[console_scripts]
+starver-ui = starver_ui:main
+version-redirect = version_redirect:main

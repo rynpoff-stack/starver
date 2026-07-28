@@ -1,0 +1,10 @@
+dashboard.py
+pyproject.toml
+redirect_core.py
+starver_ui.py
+version_redirect.py
+starver.egg-info/PKG-INFO
+starver.egg-info/SOURCES.txt
+starver.egg-info/dependency_links.txt
+starver.egg-info/entry_points.txt
+starver.egg-info/top_level.txt

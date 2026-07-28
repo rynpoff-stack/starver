@@ -1,0 +1,14 @@
+{
+  "old_app": "http://127.0.0.1:8080",
+  "new_app": "http://127.0.0.1:9000",
+  "mode": "proxy",
+  "permanent": true,
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "dashboard": {
+    "host": "127.0.0.1",
+    "port": 7860
+  }
+}

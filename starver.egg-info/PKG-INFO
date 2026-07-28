@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: starver
+Version: 1.0.0
+Summary: Перенаправление запросов со старой версии приложения на новую
+Requires-Python: >=3.10

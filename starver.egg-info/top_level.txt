@@ -1,0 +1,4 @@
+dashboard
+redirect_core
+starver_ui
+version_redirect

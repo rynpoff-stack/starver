@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starver"
+version = "1.0.0"
+description = "Перенаправление запросов со старой версии приложения на новую"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+starver-ui = "starver_ui:main"
+version-redirect = "version_redirect:main"
+
+[tool.setuptools]
+py-modules = ["redirect_core", "dashboard", "starver_ui", "version_redirect"]
